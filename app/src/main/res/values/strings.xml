@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Fotos Marte</string>
+    <string name="loading_failed">Error al cargar</string>
+    <string name="retry">Reintentar</string>
+    <string name="loading">Cargando</string>
+    <string name="mars_photo">Fotos de Marte</string>
+</resources>
